@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xena & Narko - Compteur</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            overflow: hidden;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #compteur {
+            font-family: Arial, sans-serif;
+            font-size: min(32vw, 75vh);
+            font-weight: 900;
+            font-variant-numeric: tabular-nums;
+            letter-spacing: 3px;
+            line-height: 1.2;
+
+            background: linear-gradient(
+                135deg,
+                #9146ff,
+                #ff269b
+            );
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            filter: drop-shadow(0 0 8px #9146ff88)
+                    drop-shadow(0 0 15px #ff269b55);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="compteur">05:00</div>
+
+    <script type="module" src="compteur.js"></script>
+
+</body>
+</html>

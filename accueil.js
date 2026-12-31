@@ -1,5 +1,5 @@
 import { supabase } from './supabase.js';
-
+import { installerCompteur } from './compteur-control.js';
 export async function remplirAccueil() {
 
     const contenu = document.getElementById('contenu-dashboard');
@@ -98,6 +98,7 @@ export async function remplirAccueil() {
     const { data: { session } } = await supabase.auth.getSession();
 
     if (!session || !actif()) return;
+    installerCompteur(accueil);
 
     const maintenant = new Date().toISOString();
 
