@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Xena &amp; Narko — Live Control</title>
+
+    <link rel="icon" href="logo-live-control.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE DE CONNEXION -->
+    <main id="connexion" class="login-page">
+
+        <section class="login-card">
+
+            <img src="logo-live-control.png"
+                 class="login-logo"
+                 alt="Xena & Narko">
+
+            <h1>XENA &amp; NARKO</h1>
+            <h2>LIVE CONTROL CENTER</h2>
+
+            <div class="separator"></div>
+
+            <p>Espace privé de gestion des lives</p>
+
+            <button id="connexion-discord"
+                    class="discord-button" disabled>
+                Se connecter avec Discord
+            </button>
+
+            <p id="message-connexion" role="status"></p>
+
+            <span class="secure-text">
+                🔒 Accès réservé aux membres autorisés
+            </span>
+
+        </section>
+
+    </main>
+
+    <!-- TABLEAU DE BORD -->
+    <div id="dashboard" hidden>
+
+        <aside class="sidebar">
+
+            <img src="logo-live-control.png"
+                 class="sidebar-logo"
+                 alt="Xena & Narko">
+
+            <h2>LIVE CONTROL</h2>
+
+            <nav class="navigation">
+
+                <button>🏠 Tableau de bord</button>
+
+                <button id="menu-alertes" hidden>
+                    🔔 Alertes
+                </button>
+
+                <button id="menu-evenements">🎮 Événements</button>
+
+                <button id="menu-moderation">🛡️ Modération</button>
+
+                <button id="menu-membres" hidden>
+                    👥 Gestion des membres
+                </button>
+
+                <button id="menu-parametres" hidden>
+                    ⚙️ Paramètres
+                </button>
+
+            </nav>
+
+            <button id="deconnexion">
+                Se déconnecter
+            </button>
+
+        </aside>
+
+        <main class="dashboard-content">
+
+            <header class="dashboard-header">
+
+                <h1>Tableau de bord</h1>
+
+                <div class="user-profile">
+                    <span id="nom-utilisateur"></span>
+                    <span id="role-utilisateur"></span>
+                </div>
+
+            </header>
+
+            <section id="contenu-dashboard">
+                <h2>Bienvenue dans le Live Control Center</h2>
+                <p>Les modules de gestion seront ajoutés prochainement.</p>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
